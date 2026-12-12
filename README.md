@@ -8,6 +8,7 @@
 | --- | --- | --- | --- |
 | [IncidentDesk](https://github.com/ROMPEL2000/incidentdesk#readme) | Разбор учебных журналов входа: временная шкала, фильтры, исходные события и экспорт выводов | [Открыть IncidentDesk](https://rompel2000.github.io/incidentdesk/) | React, TypeScript, Vite |
 | [APEX — Formula 1](https://github.com/ROMPEL2000/apex-f1#readme) | Русскоязычный фан-проект: команды, календарь и турнирные таблицы | [Открыть APEX F1](https://rompel2000.github.io/apex-f1/) | React, TypeScript, Vite |
+| [BOX BOX — Race Strategy Simulator](https://github.com/ROMPEL2000/box-box#readme) | Симулятор гоночной стратегии на пяти трассах. Управляйте темпом, выбирайте шины и сравнивайте результаты заездов | [Запустить BOX BOX](https://rompel2000.github.io/box-box/) | React, TypeScript, Vite, Tailwind CSS, Motion, Recharts |
 | [Predictive Maintenance](https://github.com/ROMPEL2000/predictive_maintenance_project#readme) | Учебный прогноз отказов оборудования по данным из CSV | [Видео Predictive Maintenance (MP4)](https://github.com/ROMPEL2000/predictive_maintenance_project/blob/master/demo.mp4) | Python, scikit-learn, Streamlit |
 
 ### Проверка IncidentDesk за минуту
