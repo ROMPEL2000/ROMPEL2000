@@ -15,6 +15,8 @@
 
 Откройте [рабочий стол IncidentDesk](https://rompel2000.github.io/incidentdesk/#desk), скачайте «Проверочный CSV (1 событие)» и загрузите его кнопкой «Загрузить CSV». В сводке должно остаться **1 событие и 0 предупреждений**: загруженный учебный журнал заменяет встроенный, а не дополняет его.
 
+[Скачать учебный CSV напрямую](https://raw.githubusercontent.com/ROMPEL2000/incidentdesk/main/src/one-login.csv) · [Формат CSV для своего примера](https://github.com/ROMPEL2000/incidentdesk/blob/main/docs/detection.md#формат-csv)
+
 ### Направления
 
 | Раздел | Что внутри |
