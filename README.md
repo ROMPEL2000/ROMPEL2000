@@ -10,6 +10,7 @@
 | [APEX — Formula 1](https://github.com/ROMPEL2000/apex-f1#readme) | Русскоязычный фан-проект: команды, календарь и турнирные таблицы | [Открыть APEX F1](https://rompel2000.github.io/apex-f1/) | React, TypeScript, Vite |
 | [BOX BOX — Race Strategy Simulator](https://github.com/ROMPEL2000/box-box#readme) | Симулятор гоночной стратегии на пяти трассах. Управляйте темпом, выбирайте шины и сравнивайте результаты заездов | [Запустить BOX BOX](https://rompel2000.github.io/box-box/) | React, TypeScript, Vite, Tailwind CSS, Motion, Recharts |
 | [Predictive Maintenance](https://github.com/ROMPEL2000/predictive_maintenance_project#readme) | Учебный прогноз отказов оборудования по данным из CSV | [Видео Predictive Maintenance (MP4)](https://github.com/ROMPEL2000/predictive_maintenance_project/blob/master/demo.mp4) | Python, scikit-learn, Streamlit |
+| [Phishlab](https://github.com/ROMPEL2000/phishlab#readme) | Тренажёр: найти признаки фишинга и разобрать ответ | [Открыть Phishlab](https://rompel2000.github.io/phishlab/) | React, TypeScript, Vite |
 
 ### Проверка IncidentDesk за минуту
 
@@ -26,5 +27,5 @@
 
 ### Учебные работы
 
-Учебные проекты на C# и эксперименты — во вкладке [Repositories](https://github.com/ROMPEL2000?tab=repositories).
+[LabASVT](https://github.com/ROMPEL2000/LabASVT) · [Lab3](https://github.com/ROMPEL2000/Lab3) · [Lab4](https://github.com/ROMPEL2000/Lab4) · [5lab](https://github.com/ROMPEL2000/5lab) · [6lab](https://github.com/ROMPEL2000/6lab) · [7lab](https://github.com/ROMPEL2000/7lab) · [Цифровая кафедра](https://github.com/ROMPEL2000/digital-department-main1)
 
