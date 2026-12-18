@@ -11,6 +11,7 @@
 | [BOX BOX — Race Strategy Simulator](https://github.com/ROMPEL2000/box-box#readme) | Симулятор гоночной стратегии на пяти трассах. Управляйте темпом, выбирайте шины и сравнивайте результаты заездов | [Запустить BOX BOX](https://rompel2000.github.io/box-box/) | React, TypeScript, Vite, Tailwind CSS, Motion, Recharts |
 | [Predictive Maintenance](https://github.com/ROMPEL2000/predictive_maintenance_project#readme) | Учебный прогноз отказов оборудования по данным из CSV | [Видео Predictive Maintenance (MP4)](https://github.com/ROMPEL2000/predictive_maintenance_project/blob/master/demo.mp4) | Python, scikit-learn, Streamlit |
 | [Phishlab](https://github.com/ROMPEL2000/phishlab#readme) | Тренажёр: найти признаки фишинга и разобрать ответ | [Открыть Phishlab](https://rompel2000.github.io/phishlab/) | React, TypeScript, Vite |
+| [CSV Regression Check](https://github.com/ROMPEL2000/csv-regression-check#readme) | Сравнение двух CSV-выгрузок по ключу: новые, удалённые и изменённые строки | [Пример запуска](https://github.com/ROMPEL2000/csv-regression-check#readme) | Python |
 
 ### Проверка IncidentDesk за минуту
 
